@@ -2,7 +2,7 @@ Review 2 : Due 9/24
 
 **Step 1**
 
-Look up the terms that were on your little tab of paper you picked out of the hat last class in Lidwell et al's Universal Principles of Design. Get familiar with the terms as they are used in the book.
+Look up the terms that were on your little tab of paper you picked out of the hat last class in Lidwell et al's _Universal Principles of Design_. Get familiar with the terms as they are used in the book.
 
 **Step 2**
 
