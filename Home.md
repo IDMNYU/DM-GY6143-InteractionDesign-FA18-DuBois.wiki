@@ -6,6 +6,8 @@ _Assignments_:
 
 [[Review 1]] (Due 9/17)
 
+[[Review 2]] (Due 9/24)
+
 _Software resources_:
 
 [Max/MSP](http://cycling74.com)
