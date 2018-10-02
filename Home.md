@@ -8,6 +8,8 @@ _Assignments_:
 
 [[Review 2]] (Due 9/24)
 
+[[The Mirror]] (Due 9/9)
+
 _Software resources_:
 
 [Max/MSP](http://cycling74.com)
