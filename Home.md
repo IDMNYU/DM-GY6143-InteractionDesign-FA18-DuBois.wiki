@@ -10,6 +10,8 @@ _Assignments_:
 
 [[The Mirror]] (Due 9/9)
 
+[[FIRST PROTOTYPE]] (Due 11/5)
+
 _Software resources_:
 
 [Max/MSP](http://cycling74.com)
